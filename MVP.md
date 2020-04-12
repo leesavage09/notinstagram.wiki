@@ -38,6 +38,9 @@
 * Send messages
 * Share posts
 
+## Push notification
+* on follows, likes, comments, chats
+
 
 
 # Excluded features
