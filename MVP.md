@@ -12,7 +12,6 @@ Support for mobile devices this will not return a desktop UI and should be used 
 ## User Dashboard
 * Users can add change their profile image
 * Users can view their own posts
-* Users can view posts there tagged in
 
 ## User Settings
 * users can edit the profile 
@@ -25,6 +24,10 @@ Support for mobile devices this will not return a desktop UI and should be used 
 * fit an image to the frame
 * apply image filters
 * write a caption
-* tag people
+
+## Activity Feed
+* see when they are followed
+* see when their posts are liked
+
 
 
