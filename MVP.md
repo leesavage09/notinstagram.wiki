@@ -12,7 +12,7 @@
 * apply image filters
 * write a caption including #hashtags
 
-## notifications
+## Notifications
 * new followers
 * likes
 * comments
@@ -32,7 +32,7 @@
 * like comments & posts
 * unlike comments and posts
 
-## Comment on posts
+## Comment
 * like comments
 * reply to comments
 * delete comments
