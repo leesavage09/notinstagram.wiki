@@ -1,19 +1,17 @@
 # Welcome to the notinstagram wiki!
 
-## Overview
+## Instagram webapp
 
-Instagram has multiple UI's
+Instagram has 2 user interfaces
 
-1. The app versions
-The native app UI is the most fully-featured interface and makes use of the native device features
-2. The desktop browser version
-This version is for desktop web browsers and only supported a very limited feature set excluding the ability to create posts.
-3. Mobile browser version
-This version has all the basic features but differs from the native app in many ways. Instagram restricts this though User-Agent detection to prevent desktops from having access to the ability to create posts.
+UI-1. The responsive desktop browser version
+   This version is for desktop web browsers and only supported a very limited feature set excluding the ability to create posts.
+UI-2. Mobile browser version
+   This version has all the basic features of the native app with some limitations. Instagram restricts this though User-Agent detection to prevent desktops from having access to the ability to create posts.
 
-### notinstagram
+## notinstagram webapp
 
-notinstagram will clone only the 3rd UI. When the User-Agent does not contain 'mobile' there will be an error. notinstagram must be used on a mobile device or emulated through the devtools
+notinstagram will clone UI-2 the mobile browser version. When the User-Agent does not contain 'mobile' there will be an error.
 
 Initial MVP specification<br/>
 DB Schema<br/>
