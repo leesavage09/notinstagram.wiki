@@ -1,9 +1,6 @@
 # MVP
 
-This will be a clone of the Instagram web app. The Instagram web app has 2 UI's. A mobile UI that has most of the features of the native apps and a desktop UI that has far fewer features than both. 
-
-## UI
-Support for mobile devices this will not return a desktop UI and should be used on a real mobile or in the browser using the developer tools mobile simulation mode.
+This will be a clone of the Instagram web app
 
 ## Users
 * sign up, sign in, log out
