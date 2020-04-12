@@ -13,7 +13,7 @@ profile_url     | string    | null
 created_at	| datetime  | not null
 updated_at	| datetime  | not null
 
-##posts
+## posts
 
 column name  | data type | details
 -------------|-----------|---------------
@@ -23,3 +23,15 @@ caption      | string    | null length(2200)
 image_url    | string    | not null
 created_at   | datetime  | not null
 updated_at   | datetime  | not null
+
+## notifications
+
+## follows
+
+## hashtags
+
+## likes
+
+## comments
+
+## chats
