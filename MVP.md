@@ -33,7 +33,3 @@
 ## Comment
 * Comment on a post
 * Delete comments
-
-## Chat
-* Send messages
-* Share posts
