@@ -4,4 +4,5 @@
 * Video posts
 * Geotagging
 * User tagging
-* Suggest users to follow
+* Suggesting users to follow
+* Favorites
