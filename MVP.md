@@ -33,8 +33,28 @@
 * Unlike comments and posts
 
 ## Comment
-* Write comment on post
+* Comment on a post
 * Delete comments
+
+## Chat
+* Send messages
+* Share posts
+
+
+
+# Excluded features
+
+## @user
+
+## Storys
+
+## Multi-image posts
+
+## Video posts
+
+## Geotagging
+
+## User tagging
 
 
 
