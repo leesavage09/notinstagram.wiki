@@ -29,5 +29,21 @@ Support for mobile devices this will not return a desktop UI and should be used 
 * see when they are followed
 * see when their posts are liked
 
+## Search
+* can search for users
+
+## Feed
+* view posts by followed users
+* like posts
+* Comment on posts
+* like comments
+
+## View User
+* follow/unfollow
+* view followers
+* view following
+* view posts
+
+
 
 
