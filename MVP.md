@@ -18,24 +18,24 @@
 * comments
 
 ## Search
-* can search for users
-* can search for hashtags
+* Search for users
+* Search for hashtags
 
 ## Follow
 * Users
 * Hashtags
 
 ## Hashtags
-* created in posts
+* Create
 
 ## Like
-* like comments & posts
-* unlike comments and posts
+* Like comments & posts
+* Unlike comments and posts
 
 ## Comment
-* like comments
-* reply to comments
-* delete comments
+* Like comments
+* Reply to comments
+* Delete comments
 
 
 
