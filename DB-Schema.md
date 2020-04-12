@@ -23,7 +23,7 @@ column name  | data type | details
 -------------|-----------|---------------
 id           | integer   | not null, primary key
 author_id    | integer   | not null, foreign key (users)
-caption      | string    | null length(2200)
+caption      | string    | null, length(2200)
 image_url    | string    | not null
 created_at   | datetime  | not null
 updated_at   | datetime  | not null
@@ -50,8 +50,8 @@ column name      | data type | details
 -----------------|-----------|---------------
 id               | integer   | not null, primary key
 user_id          | integer   | not null, foreign key (users)
-type             | string    | not null
-followed_id      | integer   | not null, foreign key (polymorphic)
+followed_type    | string    | not null, type(user, hashtag)
+followed_id      | integer   | not null, foreign key (polymorphic(user, hashtag))
 created_at       | datetime  | not null
 updated_at       | datetime  | not null
 
@@ -84,5 +84,16 @@ index on `liker_id`
 index on `target_id`
 
 ## comments
+
+column name  | data type | details
+-------------|-----------|---------------
+id                | integer   | not null, primary key
+author_id         | integer   | not null, foreign key(users)
+body              | string    | not null, length(2200)
+target_post       | integer   | not null, foreign key(post)
+target_comment    | integer   | null, foreign key(comment)
+
+index on `author_id`
+index on `target_post`
 
 ## chats
