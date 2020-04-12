@@ -56,6 +56,4 @@
 
 ## User tagging
 
-## Suggested user following 
-
-
+## Suggest users to follow
