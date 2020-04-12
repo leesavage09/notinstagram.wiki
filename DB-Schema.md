@@ -13,38 +13,75 @@ profile_url     | string    | null
 created_at	| datetime  | not null
 updated_at	| datetime  | not null
 
-index on `username` `unique`  
-index on `email` `unique`  
-index on `session_token` `unique`  
+index on `username` `unique: true`  
+index on `email` `unique: true`  
+index on `session_token` `unique: true`  
 
 ## posts
 
 column name  | data type | details
 -------------|-----------|---------------
 id           | integer   | not null, primary key
-author_id    | integer   | not null, indexed, foreign key (users)
+author_id    | integer   | not null, foreign key (users)
 caption      | string    | null length(2200)
 image_url    | string    | not null
 created_at   | datetime  | not null
 updated_at   | datetime  | not null
+
+index on `[author_id, created_at]` 
 
 ## notifications
 
 column name      | data type | details
 -----------------|-----------|---------------
 id               | integer   | not null, primary key
-action           | string    | not null
-source_user_id   | integer   | not null, foreign key (users)
-target_user_id   | integer   | not null, foreign key (users)
-target_id        | integer   | not null, foreign key (polymorphic)
+source_user      | integer   | not null, foreign key (users)
+notify_user      | integer   | not null, foreign key (users)
+target_type      | string    | not null, type(like-post, like-comment, comment-post, follow-user)
+target_id        | integer   | not null, foreign key (polymorphic(post, comment, user))
 created_at       | datetime  | not null
 updated_at       | datetime  | not null
 
+index on `[target_user, created_at]`  
+
 ## follows
+
+column name      | data type | details
+-----------------|-----------|---------------
+id               | integer   | not null, primary key
+user_id          | integer   | not null, foreign key (users)
+type             | string    | not null
+followed_id      | integer   | not null, foreign key (polymorphic)
+created_at       | datetime  | not null
+updated_at       | datetime  | not null
+
+index on `user_id` `unique: true` 
+index on `followed_id` `unique: true`  
 
 ## hashtags
 
+column name      | data type | details
+-----------------|-----------|---------------
+id               | integer   | not null, primary key
+tag              | string    | not null
+created_at       | datetime  | not null
+updated_at       | datetime  | not null
+
+index on `tag` `unique: true` 
+
 ## likes
+
+column name  | data type | details
+-------------|-----------|---------------
+id           | integer   | not null, primary key
+liker_id     | integer   | not null, foreign key(user)
+target_type  | string    | not null, type(post/comment)
+target_id    | integer   | not null, foreign key (polymorphic(post/comment))
+created_at   | datetime  | not null
+updated_at   | datetime  | not null
+
+index on `liker_id`
+index on `target_id`
 
 ## comments
 
