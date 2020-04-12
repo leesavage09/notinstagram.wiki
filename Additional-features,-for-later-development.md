@@ -6,3 +6,5 @@
 * User tagging
 * Suggesting users to follow
 * Favorites
+* Send chat messages
+* Share posts to chat
