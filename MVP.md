@@ -7,8 +7,6 @@
 ## Post
 * Create edit and delete posts
 * upload an image file
-* rotate image
-* fit an image to the frame
 * apply image filters
 * write a caption including #hashtags
 
