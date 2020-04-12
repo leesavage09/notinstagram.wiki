@@ -1,7 +1,3 @@
-# MVP
-
-This will be a clone of the Instagram web app
-
 ## Users
 * sign up, sign in, log out
 * Change their profile image
