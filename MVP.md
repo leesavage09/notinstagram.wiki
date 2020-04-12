@@ -33,8 +33,7 @@
 * Unlike comments and posts
 
 ## Comment
-* Like comments
-* Reply to comments
+* Write comment on post
 * Delete comments
 
 
