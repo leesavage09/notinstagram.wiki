@@ -33,3 +33,5 @@
 ## Comment
 * Comment on a post
 * Delete comments
+
+[Additional features, for future development](https://github.com/leesavage09/notinstagram/wiki/Additional-features,-for-future-development)
