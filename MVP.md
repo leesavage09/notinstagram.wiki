@@ -1,8 +1,8 @@
 ## Users
-* sign up, sign in, log out
+* Sign up
+* Log in/out
 * Change their profile image
-* edit name, username, email and bio 
-* users can change there password
+* Change: name, username, email, bio and password
 
 ## Post
 * Create edit and delete posts
