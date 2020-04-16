@@ -17,25 +17,25 @@
 ### search
 * Find users and hashtags by search query `GET /api/search`
 
-### Follows
+### follows
 * Follow user `POST /api/users/:id/follow/`
 * Follow hashtags `POST /api/hashtags/:id/follow/`
 
-### Posts
+### posts
 * Create new post `POST /api/posts`
 * Update post `PATCH /api/posts/:id`
 * Delete post `DELETE /api/posts/:id`
 
-### Like
+### like
 * Like a post `POST /api/posts/:id/like`
 * Unlike a post `DELETE /api/posts/:id/like`
 * Like a comment `POST /api/comments/:id/like`
 * Unlike a comment `DELETE /api/comments/:id/like`
 
-### Comment
+### comment
 * Comment on a post `POST /api/post/:id/comment`
 * Delete a comment `DELETE /api/post/:id/comment`
 
-### Notifications
+### notifications
 * Get users notification `GET /api/notifications`
 
