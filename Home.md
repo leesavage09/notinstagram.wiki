@@ -27,5 +27,5 @@ A detailed interactive prototype will not be required as Instagram will serve as
    
 * [DB schema](https://github.com/leesavage09/notinstagram/wiki/DB-Schema)   
 * [Backend-routes](https://github.com/leesavage09/notinstagram/wiki/REST-API)   
-* State shape   
+* [Redux sample state shape](https://github.com/leesavage09/notinstagram/wiki/Redux-sample-state-shape)   
 * [Front-end routes & components](https://github.com/leesavage09/notinstagram/wiki/Front-end-routes-&-components)
