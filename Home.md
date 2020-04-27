@@ -1,6 +1,6 @@
 # Welcome to the notinstagram wiki!
 
-Notinstagram is a clone of the Instagram web-app. The Instagram web-app has limited features compared with its native counterparts. 
+notinstagram is a clone of the Instagram web-app. The Instagram web-app has limited features compared with its native counterparts. 
 
 Some of the main differences between Instagram native and the Instagram web-app are:
 * 1
