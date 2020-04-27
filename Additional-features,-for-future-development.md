@@ -9,4 +9,4 @@
 * Send chat messages
 * Share posts to chat
 
-[DB Schema](https://github.com/leesavage09/notinstagram/wiki/DB-Schema)
+[Back](https://github.com/leesavage09/notinstagram/wiki)
