@@ -13,12 +13,10 @@
   errors: {
     user: {
       username: [
-        'You must choose a username.',
         'Username can only use letters, numbers, underscores and periods'
       ],
       email: [
-        'You must have an email address',
-        'Email is not valid'
+        'You must have an email address'
       ],
       password: [
         'Password must be at least 6 characters long'
