@@ -18,6 +18,6 @@ notinstagram will clone UI-2 the mobile browser version. When the User-Agent doe
 [MVP feature list](https://github.com/leesavage09/notinstagram/wiki/MVP)<br/>
 [Additional features, for future development](https://github.com/leesavage09/notinstagram/wiki/Additional-features,-for-future-development)<br/>
 [DB Schema](https://github.com/leesavage09/notinstagram/wiki/DB-Schema)<br/>
+[Backend-routes](https://github.com/leesavage09/notinstagram/wiki/REST-API)<br/>
 State shape<br/>
 [Front-end routes & components](https://github.com/leesavage09/notinstagram/wiki/Front-end-routes-&-components)<br/>
-[Backend-routes](https://github.com/leesavage09/notinstagram/wiki/REST-API)<br/>
