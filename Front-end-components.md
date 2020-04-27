@@ -1,15 +1,15 @@
 ## Components
 
-`header`
-`bottom-nav`
+`header`   
+`bottom-nav`   
 
-`post`
-    `post-header`
-        `profile-icon`
-    `post-image`
-    `post-buttons`
-        `post button`
-    `likes-lable`
-    `comments`
+`post`   
+    `post-header`   
+        `profile-icon`   
+    `post-image`   
+    `post-buttons`   
+        `post button`   
+    `likes-lable`   
+    `comments`   
     
-`modal-options`
+`modal-options`   
