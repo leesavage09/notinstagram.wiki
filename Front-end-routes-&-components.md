@@ -1,13 +1,14 @@
+The inital build is for mobile User-Agents. Non mobile useragets will eventulay receve a diffrent UI
+
 Routes are described as    
-`/path`   
+`/path`
 
 Components are described as 
 * `component_name`   
 * * `nested_component_name`
 
 Components will only have their subcomponents described once. When referenced later there subcomponents should be assumed from the previous description 
-
-
+ 
 ## Public routes
 
 `/login`   
@@ -16,7 +17,7 @@ Components will only have their subcomponents described once. When referenced la
 ## Auth routes & their components
 
 ### `/` The users feed
-* `page-header`   
+* `mobile-header`   
 * `post`
 * * `post-header`   
 * * * `profile-icon`   
@@ -30,12 +31,12 @@ Components will only have their subcomponents described once. When referenced la
 * `bottom-nav`   
 
 ### `/post` A particular post  
-* `page-header`  
+* `mobile-header`  
 * `post`   
 * `bottom-nav`
 
 ### `/post/comments` The comments on a post
-* `page-header` 
+* `mobile-header` 
 * `comment-input`
 * `comment`
 * * `profile-icon`
