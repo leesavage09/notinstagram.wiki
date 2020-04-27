@@ -19,5 +19,5 @@ notinstagram will clone UI-2 the mobile browser version. When the User-Agent doe
 [Additional features, for future development](https://github.com/leesavage09/notinstagram/wiki/Additional-features,-for-future-development)<br/>
 [DB Schema](https://github.com/leesavage09/notinstagram/wiki/DB-Schema)<br/>
 State shape<br/>
-frontend-routes<br/>
+[Front-end routes & components](https://github.com/leesavage09/notinstagram/wiki/Front-end-routes-&-components)<br/>
 [Backend-routes](https://github.com/leesavage09/notinstagram/wiki/REST-API)<br/>
