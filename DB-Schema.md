@@ -17,6 +17,12 @@ index on `username` `unique: true`
 index on `email` `unique: true`  
 index on `session_token` `unique: true`  
 
+has_many 
+posts
+notifications
+follows
+followers
+
 ## posts
 
 column name  | data type | details
@@ -29,6 +35,15 @@ created_at   | datetime  | not null
 updated_at   | datetime  | not null
 
 index on `[author_id, created_at]` 
+
+belongs_to
+author
+
+has_many
+hastags
+likes
+comments
+
 
 ## notifications
 
