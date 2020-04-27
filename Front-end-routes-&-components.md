@@ -12,7 +12,10 @@ Components will only have their subcomponents described once. When referenced la
 ## Public routes
 
 `/login`   
-`/signup`
+* page content
+
+`/signup`   
+* page content
 
 ## Auth routes & their components
 
@@ -99,15 +102,17 @@ Components will only have their subcomponents described once. When referenced la
  
 ### `/account/options` The account options page  
 * `mobile-header` 
-* 
+* page content
 * `bottom-nav`
  
 ### `/account/edit` Change the users details   
 * `mobile-header` 
+* page content
 * `bottom-nav`
 
 ### `/account/password` Change the users password
-* `mobile-header` 
+* `mobile-header`
+* page content 
 * `bottom-nav`
 
 [Back](https://github.com/leesavage09/notinstagram/wiki)
