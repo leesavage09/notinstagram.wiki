@@ -95,3 +95,5 @@ target_comment    | integer   | null, foreign key(comment)
 
 index on `author_id`
 index on `target_post`
+
+[Back](https://github.com/leesavage09/notinstagram/wiki)
