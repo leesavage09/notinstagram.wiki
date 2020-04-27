@@ -8,6 +8,7 @@
 `/` The users feed
 
 `/post` A particular post 
+`/post/comments` The comments on a post
 
 `/profile/:id` A users profile page   
 `/profile/:id/followers` A users followers   
