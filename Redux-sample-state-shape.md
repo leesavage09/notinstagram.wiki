@@ -1,6 +1,7 @@
-== Errors
+## Errors
 
-=== Sesion errors
+### Sesion errors
+````js
   errors: {
     session: {
       auth: [
@@ -8,8 +9,9 @@
       ]
     }
   }
+````
 
-=== User errors
+## User errors
   errors: {
     user: {
       username: [
