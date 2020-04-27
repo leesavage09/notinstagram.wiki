@@ -7,7 +7,7 @@ Components are described as
 * `component_name`   
 * * `nested_component_name`
 
-Components will only have their subcomponents described once. When referenced later there subcomponents should be assumed from the previous description 
+Components will only have their subcomponents described once. When referenced later the subcomponents should be assumed from the previous definition 
  
 ## Public routes
 
@@ -17,17 +17,18 @@ Components will only have their subcomponents described once. When referenced la
 ## Auth routes & their components
 
 ### `/` The users feed
-* `mobile-header`   
-* `post`
-* * `post-header`   
-* * * `profile-icon`   
-* * `post-image`   
-* * `post-buttons`   
-* * * `post button`   
-* * `likes-lable`   
-* * `post-body`
-* * `post-comments`
-* * ....[more posts]
+* `mobile-header`  
+* `posts` 
+* * `post`
+* * * `post-header`   
+* * * * `profile-icon`   
+* * * `post-image`   
+* * * `post-buttons`   
+* * * * `post button`   
+* * * `likes-lable`   
+* * * `post-body`
+* * * `post-comments`
+* * * * `comment`
 * `bottom-nav`   
 
 ### `/post` A particular post  
@@ -44,17 +45,18 @@ Components will only have their subcomponents described once. When referenced la
 * `bottom-nav`
 
 ### `/profile/:id` A users profile page   
-* `page-header` 
-* 
+* `mobile-header` 
+* `profile-icon`
+
 * `bottom-nav`
 
 ### `/profile/:id/followers` A users followers   
-* `page-header` 
+* `mobile-header` 
 * 
 * `bottom-nav`
 
 ### `/profile/:id/following` A users following   
-* `page-header` 
+* `mobile-header` 
 * 
 * `bottom-nav`
 
@@ -69,27 +71,27 @@ Components will only have their subcomponents described once. When referenced la
 * 
 
 ### `/activity` The notification feed
-* `page-header` 
+* `mobile-header` 
 * 
 * `bottom-nav`
 
 ### `/account` The loged in users account page   
-* `page-header` 
+* `mobile-header` 
 * 
 * `bottom-nav`
  
 ### `/account/options` The account options page  
-* `page-header` 
+* `mobile-header` 
 * 
 * `bottom-nav`
  
 ### `/account/edit` Change the users details   
-* `page-header` 
+* `mobile-header` 
 * 
 * `bottom-nav`
 
 ### `/account/password` Change the users password
-* `page-header` 
+* `mobile-header` 
 * 
 * `bottom-nav`
 
