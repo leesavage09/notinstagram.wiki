@@ -23,7 +23,7 @@ column name  | data type | details
 -------------|-----------|---------------
 id           | integer   | not null, primary key
 author_id    | integer   | not null, foreign key (users)
-caption      | string    | null, length(2200)
+body      | string    | null, length(2200)
 image_url    | string    | not null
 created_at   | datetime  | not null
 updated_at   | datetime  | not null
