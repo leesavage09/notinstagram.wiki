@@ -1,23 +1,31 @@
-{      
-  session: {   
-    user: {   
-      id: 19,   
-      email: 'leesavage@gmail.com',   
-      username: 'leesavage',   
-      name: 'Lee Savage',   
-      bio: 'This is my proper bio',   
-      profile_url: null   
-    }   
-  },   
-  loading: false,   
-  errors: {   
-    session: {   
-      login: [],   
-      logout: []   
-    },   
-    user: {   
-      signup: [],   
-      update: []   
-    }   
-  }   
-}
+== Errors
+
+=== Sesion errors
+  errors: {
+    session: {
+      auth: [
+        'username or password incorect'
+      ]
+    },
+    user: {}
+  }
+
+=== User errors
+  errors: {
+    session: {},
+    user: {
+      username: [
+        'You must choose a username.',
+        'Username can only use letters, numbers, underscores and periods'
+      ],
+      email: [
+        'You must have an email address',
+        'Email is not valid'
+      ],
+      password: [
+        'Password must be at least 6 characters long'
+      ]
+    }
+  }
+
+== Lo
