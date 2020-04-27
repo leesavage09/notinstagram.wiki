@@ -1,0 +1,83 @@
+## Routes
+
+`/login`   
+`/signup`
+
+## Auth Routes & their components
+
+### `/` The users feed
+* `page-header`   
+* `post`
+* * `post-header`   
+* * * `profile-icon`   
+* * `post-image`   
+* * `post-buttons`   
+* * * `post button`   
+* * `likes-lable`   
+* * `post-body`
+* * `post-comments`
+* * ....[more posts]
+* `bottom-nav`   
+
+### `/post` A particular post  
+* `page-header`  
+* `post`   
+* `bottom-nav`
+
+### `/post/comments` The comments on a post
+* `page-header` 
+* `comment-input`
+* `comment`
+* * `profile-icon`
+* * `comment-body`
+* `bottom-nav`
+
+### `/profile/:id` A users profile page   
+* `page-header` 
+* 
+* `bottom-nav`
+
+### `/profile/:id/followers` A users followers   
+* `page-header` 
+* 
+* `bottom-nav`
+
+### `/profile/:id/following` A users following   
+* `page-header` 
+* 
+* `bottom-nav`
+
+### `/explore` Search profiles and hashtags    
+* 
+* `bottom-nav`
+
+### `/create/style` Image editor   
+* 
+
+### `/create/details` Post editor   
+* 
+
+### `/activity` The notification feed
+* `page-header` 
+* 
+* `bottom-nav`
+
+### `/account` The loged in users account page   
+* `page-header` 
+* 
+* `bottom-nav`
+ 
+### `/account/options` The account options page  
+* `page-header` 
+* 
+* `bottom-nav`
+ 
+### `/account/edit` Change the users details   
+* `page-header` 
+* 
+* `bottom-nav`
+
+### `/account/password` Change the users password
+* `page-header` 
+* 
+* `bottom-nav`
