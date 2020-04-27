@@ -3,10 +3,10 @@
 notinstagram is a clone of the Instagram web-app. The Instagram web-app has limited features compared with its native counterparts. 
 
 Some of the main differences between Instagram native and the Instagram web-app are:
-* 1
-* 2
-* 3
-* ...
+* You can only make a post in the web-app when the User-Agent string indicates a mobile phone. This is to prevent desktops from creating posts. To test this feature you can spoof the User-Agent with browser DevTools or use a mobile phone
+* The web-app is slower than the native app
+* 3 The web-app is styled differently and the layout is optimised for mouse/keyboard rather than mobile. Typing and touch inputs locations and hints are most affected
+
 
 ## Features
 
