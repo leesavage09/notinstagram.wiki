@@ -25,4 +25,4 @@ Since Instagram already exists a full set of wireframes are not required
 
 ## Prototypes
 
-detailed interactive prototypes are not required as Instagram will serve as the reference for the details of the design
+Detailed interactive prototypes are not required as Instagram will serve as the reference for the details of the design
