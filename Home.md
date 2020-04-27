@@ -1,4 +1,4 @@
-# Welcome to the notinstagram wiki!
+# Design brief!
 
 notinstagram is a clone of the Instagram web-app. The Instagram web-app has limited features compared with its native counterparts. 
 
