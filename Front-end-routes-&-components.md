@@ -1,9 +1,19 @@
-## Routes
+Routes are described as    
+`/path`   
+
+Components are described as 
+* `component_name`   
+* * `nested_component_name`
+
+Components will only have their subcomponents described once. When referenced later there subcomponents should be assumed from the previous description 
+
+
+## Public routes
 
 `/login`   
 `/signup`
 
-## Auth Routes & their components
+## Auth routes & their components
 
 ### `/` The users feed
 * `page-header`   
