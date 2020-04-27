@@ -8,7 +8,7 @@ Some of the main differences between Instagram native and the Instagram web-app 
 * 3
 * ...
 
-### Features
+## Features
 
 * [MVP feature list](https://github.com/leesavage09/notinstagram/wiki/MVP)     
 * [Additional features, for future development](https://github.com/leesavage09/notinstagram/wiki/Additional-features,-for-future-development)   
