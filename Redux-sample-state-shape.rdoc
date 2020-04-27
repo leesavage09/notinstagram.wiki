@@ -28,4 +28,15 @@
     }
   }
 
-== Lo
+== Session
+
+  session: {
+    user: {
+      id: 4,
+      email: 'someone@gmail.com',
+      username: 'someone',
+      name: 'Some Name',
+      bio: 'This is my bio',
+      profile_url: null
+    }
+  }
