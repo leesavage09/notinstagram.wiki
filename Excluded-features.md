@@ -1,3 +1,5 @@
+The following features will be excluded from the initial build.
+
 * @user
 * Storys
 * Multi-image posts
