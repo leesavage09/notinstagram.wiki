@@ -6,13 +6,11 @@
       auth: [
         'username or password incorect'
       ]
-    },
-    user: {}
+    }
   }
 
 === User errors
   errors: {
-    session: {},
     user: {
       username: [
         'You must choose a username.',
