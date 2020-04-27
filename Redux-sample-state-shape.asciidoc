@@ -37,3 +37,11 @@
     }
   }
 
+  posts: {
+    34: {
+      id: 34,
+      author_id: 4,
+      body: 'text'
+      image_url:  '###'      
+    }
+  }
