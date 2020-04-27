@@ -1,4 +1,4 @@
-The inital build is for mobile User-Agents. Non mobile useragets will eventulay receve a diffrent UI
+The inital build is for mobile User-Agents. Non mobile useragets will have a diffrent UI
 
 Routes are described as    
 `/path`
@@ -18,10 +18,10 @@ Components will only have their subcomponents described once. When referenced la
 
 ### `/` The users feed
 * `mobile-header`  
-* `posts` 
+* `post_feed` 
 * * `post`
 * * * `post-header`   
-* * * * `profile-icon`   
+* * * * `followable-icon` 
 * * * `post-image`   
 * * * `post-buttons`   
 * * * * `post button`   
@@ -40,44 +40,61 @@ Components will only have their subcomponents described once. When referenced la
 * `mobile-header` 
 * `comment-input`
 * `comment`
-* * `profile-icon`
+* * `followable-icon`
 * * `comment-body`
 * `bottom-nav`
 
 ### `/profile/:id` A users profile page   
 * `mobile-header` 
-* `profile-icon`
-
+* `followable-icon`
+* `profile_details`
+* * `profile_summary`
+* * `post_grid`
+* * `posts_feed`
 * `bottom-nav`
 
 ### `/profile/:id/followers` A users followers   
 * `mobile-header` 
-* 
+* `followable_items`
+* * `followable_item`
+* * * `followable-icon`
 * `bottom-nav`
 
 ### `/profile/:id/following` A users following   
 * `mobile-header` 
-* 
+* `followable_items`
 * `bottom-nav`
 
 ### `/explore` Search profiles and hashtags    
-* 
+* `mobile-header` 
+* * `followable_items`
+* * * `followable_item`
 * `bottom-nav`
 
 ### `/create/style` Image editor   
-* 
+* `mobile-header` 
+* `image_editor`
+* * `?`
+* `bottom-nav`
 
 ### `/create/details` Post editor   
-* 
+* `mobile-header` 
+* `post_caption_editor`
+* * `followable-icon`
+* `bottom-nav`
+
 
 ### `/activity` The notification feed
 * `mobile-header` 
-* 
+* `activity_items`
+* * `activity_item`
+* * * `followable-icon`
 * `bottom-nav`
 
 ### `/account` The loged in users account page   
 * `mobile-header` 
-* 
+* `followable-icon`
+* `profile_details`
 * `bottom-nav`
  
 ### `/account/options` The account options page  
@@ -87,12 +104,10 @@ Components will only have their subcomponents described once. When referenced la
  
 ### `/account/edit` Change the users details   
 * `mobile-header` 
-* 
 * `bottom-nav`
 
 ### `/account/password` Change the users password
 * `mobile-header` 
-* 
 * `bottom-nav`
 
 [Back](https://github.com/leesavage09/notinstagram/wiki)
