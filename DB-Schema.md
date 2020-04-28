@@ -68,25 +68,35 @@ source_user
 column name      | data type | details
 -----------------|-----------|---------------
 id               | integer   | not null, primary key
-user_id          | integer   | not null, foreign key (users)
+follower_id      | integer   | not null, foreign key (users)
 followed_type    | string    | not null, type(user, hashtag)
 followed_id      | integer   | not null, foreign key (polymorphic(user, hashtag))
 created_at       | datetime  | not null
 updated_at       | datetime  | not null
 
 index on `user_id` `unique: true` 
-index on `followed_id` `unique: true`  
+index on `followed_id` `unique: true` 
+
+belongsto
+follower
+followed
+ 
 
 ## hashtags
 
 column name      | data type | details
 -----------------|-----------|---------------
 id               | integer   | not null, primary key
-tag              | string    | not null
+tag_name         | string    | not null
+post_id          | integer   | not null
 created_at       | datetime  | not null
 updated_at       | datetime  | not null
 
-index on `tag` `unique: true` 
+index on [`tag_name`, `post_id`] `unique: true` 
+
+belongs_to post
+
+hasmany followers  ? can you see who is following a hastag
 
 ## likes
 
