@@ -76,6 +76,10 @@ index on `[author_id, created_at]`
     class_name: 'Comment',
     foreign_key: :post_id,
     dependent: :destroy
+
+  belongs_to :author,   
+    class_name: 'User',   
+    foreign_key: :author_id    
 ````
 
 ## notifications
@@ -193,3 +197,6 @@ belongs_to :author,
     optional: true,   
     polymorphic: true      
 ````
+
+
+notification missing assosation for entity - also rename entity
