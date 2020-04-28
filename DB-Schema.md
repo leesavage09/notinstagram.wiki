@@ -88,7 +88,7 @@ column name      | data type | details
 -----------------|-----------|---------------
 id               | integer   | not null, primary key
 name             | string    | not null
-post_id          | integer   | not null
+post_id          | integer   | not null, foreign key (posts)
 created_at       | datetime  | not null
 updated_at       | datetime  | not null
 
@@ -112,6 +112,8 @@ updated_at   | datetime  | not null
 index on [`liker_id`, `entity_type`, `entity_id`]  `unique: true`
 index on [`entity_type`, `entity_id`]
 
+belongs_to liker
+
 ## comments
 
 column name  | data type | details
@@ -120,9 +122,13 @@ id                | integer   | not null, primary key
 author_id         | integer   | not null, foreign key(users)
 body              | string    | not null, length(2200)
 post_id           | integer   | not null, foreign key(post)
-target_comment    | integer   | null, foreign key(comment)
+parent_comment_id | integer   | null, foreign key(comment)
 
 index on `author_id`
 index on `target_post`
+
+belongs_to author, post, comment
+
+has_many likes, comments
 
 [Back](https://github.com/leesavage09/notinstagram/wiki)
