@@ -149,11 +149,23 @@ post_id          | integer   | not null, foreign key (posts)
 created_at       | datetime  | not null
 updated_at       | datetime  | not null
 
+### Index
+````ruby
 index on [`name`, `post_id`] `unique: true` 
+````
 
-belongs_to post
+### Relations    ???????????????????THIS CANT WORK
+````ruby
+  has_many :followers, -> { where followed_entity: 'hashtag' },   
+    class_name: 'Follow',
+    foreign_key: :followed_id, 
+    dependent: :destroy
 
-hasmany followers  ? can you see who is following a hastag
+  belongs_to :posts,   
+    class_name: 'Post',   
+    foreign_key: :post_id    
+````
+????????????????? hasmany   ? can you see who is following a hastag
 
 ## likes
 
@@ -161,15 +173,25 @@ column name  | data type | details
 -------------|-----------|---------------
 id           | integer   | not null, primary key
 liker_id     | integer   | not null, foreign key(user)
-entity_type  | string    | not null, type(post/comment)
-entity_id    | integer   | not null, foreign key (polymorphic(post/comment))
+liked_type   | string    | not null,
+liked_id     | integer   | not null, polymorphic(post, comment)
 created_at   | datetime  | not null
 updated_at   | datetime  | not null
 
-index on [`liker_id`, `entity_type`, `entity_id`]  `unique: true`
-index on [`entity_type`, `entity_id`]
+### Index
+````ruby
+index on [`liker_id`, `liked_type`, `liked_id`]  `unique: true`
+index on [`liked_type`, `liked_id`]
+````
 
-belongs_to liker
+### Relations
+````ruby
+  belongs_to :liker,   
+    class_name: 'User',   
+    foreign_key: :liker_id  
+
+  belongs_to :liked, polymorphic: true    
+````
 
 ## comments
 
@@ -181,25 +203,40 @@ body              | string    | not null, length(2200)
 post_id           | integer   | not null, foreign key(post)
 parent_comment_id | integer   | null, foreign key(comment)
 
+### Index
+````ruby
 index on `author_id`
 index on `target_post`
+````
 
-belongs_to author, post, comment
+### Relations
+````ruby
+  belongs_to :author,   
+    class_name: 'User',   
+    foreign_key: :author_id  
 
-has_many likes, comments
+  belongs_to :post,   
+    class_name: 'Post',   
+    foreign_key: :post_id 
+
+  belongs_to :parent_comment,   
+    class_name: 'Comment',   
+    foreign_key: :parent_comment_id,   
+    optional: true 
+
+  has_many :comments, -> { where parent_comment_id: :id },   
+    class_name: 'Comment',
+    foreign_key: :??????
+
+  has_many :likes,   
+    class_name: 'Like',
+    foreign_key: :liked_id
+````
+
 
 [Back](https://github.com/leesavage09/notinstagram/wiki)
 
 
 
-````ruby
-belongs_to :author,   
-    class_name: 'User',   
-    foreign_key: :author_id ,
-    dependent: :destroy,   
-    optional: true,   
-    polymorphic: true      
-````
 
-
-notification missing assosation for entity - also rename entity
+notification missing association for entity - also rename entity
