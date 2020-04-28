@@ -53,7 +53,7 @@ id                | integer   | not null, primary key
 source_user       | integer   | not null, foreign key (users)
 notified_user     | integer   | not null, foreign key (users)
 notification_type | string    | not null, type(post-like, comment-like, comment-post, followed-user)
-subject_id        | integer   | not null, foreign key (polymorphic(post, comment, follow))
+entity_id        | integer   | not null, foreign key (polymorphic(post, comment, follow))
 created_at        | datetime  | not null
 updated_at        | datetime  | not null
 
@@ -69,7 +69,7 @@ column name      | data type | details
 -----------------|-----------|---------------
 id               | integer   | not null, primary key
 follower_id      | integer   | not null, foreign key (users)
-followed_type    | string    | not null, type(user, hashtag)
+followed_entity  | string    | not null, type(user, hashtag)
 followed_id      | integer   | not null, foreign key (polymorphic(user, hashtag))
 created_at       | datetime  | not null
 updated_at       | datetime  | not null
