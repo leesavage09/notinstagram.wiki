@@ -28,14 +28,14 @@ index on `session_token` `unique: true`
     foreign_key: :notified_user,
     dependent: :destroy
 
-  has_many :followers,???DONT know how
+  has_many :followers, -> { where followed_entity: 'user' },   
     class_name: 'Follow',
     foreign_key: :followed_id, 
     dependent: :destroy
 
-  has_many :follows,???DONT know how
+  has_many :follows,   
     class_name: 'Follow',
-    foreign_key: :followed_id,
+    foreign_key: :follower_id,
     dependent: :destroy
 ````
 
