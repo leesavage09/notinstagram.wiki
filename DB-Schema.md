@@ -87,12 +87,12 @@ followed
 column name      | data type | details
 -----------------|-----------|---------------
 id               | integer   | not null, primary key
-tag_name         | string    | not null
+name             | string    | not null
 post_id          | integer   | not null
 created_at       | datetime  | not null
 updated_at       | datetime  | not null
 
-index on [`tag_name`, `post_id`] `unique: true` 
+index on [`name`, `post_id`] `unique: true` 
 
 belongs_to post
 
@@ -104,13 +104,13 @@ column name  | data type | details
 -------------|-----------|---------------
 id           | integer   | not null, primary key
 liker_id     | integer   | not null, foreign key(user)
-target_type  | string    | not null, type(post/comment)
-target_id    | integer   | not null, foreign key (polymorphic(post/comment))
+entity_type  | string    | not null, type(post/comment)
+entity_id    | integer   | not null, foreign key (polymorphic(post/comment))
 created_at   | datetime  | not null
 updated_at   | datetime  | not null
 
-index on `liker_id`
-index on `target_id`
+index on [`liker_id`, `entity_type`, `entity_id`]  `unique: true`
+index on [`entity_type`, `entity_id`]
 
 ## comments
 
@@ -119,7 +119,7 @@ column name  | data type | details
 id                | integer   | not null, primary key
 author_id         | integer   | not null, foreign key(users)
 body              | string    | not null, length(2200)
-target_post       | integer   | not null, foreign key(post)
+post_id           | integer   | not null, foreign key(post)
 target_comment    | integer   | null, foreign key(comment)
 
 index on `author_id`
