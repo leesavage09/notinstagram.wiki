@@ -13,18 +13,32 @@ profile_url     | string    | null
 created_at	| datetime  | not null
 updated_at	| datetime  | not null
 
+````ruby
 index on `username` `unique: true`  
 index on `email` `unique: true`  
 index on `session_token` `unique: true` 
 
- 
+  has_many :posts,
+    class_name: 'Post',
+    foreign_key: :author_id,
+    dependent: :destroy
 
-has_many 
-posts
-notifications
-follows
-followers
-hashtags
+  has_many :notifications,
+    class_name: 'Notification',
+    foreign_key: :notified_user,
+    dependent: :destroy
+
+  has_many :followers,???DONT know how
+    class_name: 'Follow',
+    foreign_key: :followed_id, 
+    dependent: :destroy
+
+  has_many :follows,???DONT know how
+    class_name: 'Follow',
+    foreign_key: :followed_id,
+    dependent: :destroy
+````
+
 
 ## posts
 
@@ -37,6 +51,7 @@ image_url    | string    | not null
 created_at   | datetime  | not null
 updated_at   | datetime  | not null
 
+````ruby
 index on `[author_id, created_at]`    
 
 belongs_to :author,   
@@ -45,6 +60,7 @@ belongs_to :author,
     dependent: :destroy,   
     optional: true,   
     polymorphic: true      
+````
 
 has_many
 hastags
