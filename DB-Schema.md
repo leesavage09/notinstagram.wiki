@@ -15,7 +15,9 @@ updated_at	| datetime  | not null
 
 index on `username` `unique: true`  
 index on `email` `unique: true`  
-index on `session_token` `unique: true`  
+index on `session_token` `unique: true` 
+
+ 
 
 has_many 
 posts
@@ -35,9 +37,14 @@ image_url    | string    | not null
 created_at   | datetime  | not null
 updated_at   | datetime  | not null
 
-index on `[author_id, created_at]` 
+index on `[author_id, created_at]`    
 
-belongs_to author
+belongs_to :author,   
+    class_name: 'User',   
+    foreign_key: :author_id ,
+    dependent: :destroy,   
+    optional: true,   
+    polymorphic: true      
 
 has_many
 hastags
