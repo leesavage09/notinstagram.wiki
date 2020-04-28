@@ -57,7 +57,8 @@ updated_at   | datetime  | not null
 
 ### Index
 ````ruby
-index on `[author_id, created_at]`    
+index on `author_id`   
+index on `created_at'   
 ````
 
 ### Relations
