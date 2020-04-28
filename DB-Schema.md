@@ -90,8 +90,8 @@ column name       | data type | details
 id                | integer   | not null, primary key
 source_user_id    | integer   | not null, foreign key (users)
 notified_user_id  | integer   | not null, foreign key (users)
-notification_type | string    | not null, type(post-like, comment-like, comment-post, followed-user)
-entity_id         | integer   | not null, foreign key (polymorphic(post, comment, follow))
+subject_type      | string    | not null, 
+subject_id        | integer   | not null, polymorphic(like, comment, follow)
 created_at        | datetime  | not null
 updated_at        | datetime  | not null
 
@@ -109,6 +109,8 @@ index on `[notified_user, created_at]`
   belongs_to :source_user,   
     class_name: 'User',   
     foreign_key: :source_user_id  
+
+  belongs_to :subject, polymorphic: true   
 ````
 
 ## follows
@@ -117,14 +119,14 @@ column name      | data type | details
 -----------------|-----------|---------------
 id               | integer   | not null, primary key
 follower_id      | integer   | not null, foreign key (users)
-followed_type    | string    | not null, type(user, hashtag)
-followed_id      | integer   | not null, foreign key (polymorphic(user, hashtag))
+followed_type    | string    | not null,
+followed_id      | integer   | not null, polymorphic(user, hashtag)
 created_at       | datetime  | not null
 updated_at       | datetime  | not null
 
 ## Index
 ````ruby
-index on `user_id` `unique: true` 
+index on `follower_id` `unique: true` 
 index on `followed_id` `unique: true` 
 ````
 
