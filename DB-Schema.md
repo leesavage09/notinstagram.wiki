@@ -224,6 +224,7 @@ index on `target_post`
     foreign_key: :parent_comment_id,   
     optional: true 
 
+????????????????? hasmany   ? can you see who is following a hastag
   has_many :comments, -> { where parent_comment_id: :id },   
     class_name: 'Comment',
     foreign_key: :??????
@@ -235,8 +236,3 @@ index on `target_post`
 
 
 [Back](https://github.com/leesavage09/notinstagram/wiki)
-
-
-
-
-notification missing association for entity - also rename entity
