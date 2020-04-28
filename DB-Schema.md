@@ -22,6 +22,7 @@ posts
 notifications
 follows
 followers
+hashtags
 
 ## posts
 
@@ -29,15 +30,14 @@ column name  | data type | details
 -------------|-----------|---------------
 id           | integer   | not null, primary key
 author_id    | integer   | not null, foreign key (users)
-body      | string    | null, length(2200)
+body         | string    | null, length(2200)
 image_url    | string    | not null
 created_at   | datetime  | not null
 updated_at   | datetime  | not null
 
 index on `[author_id, created_at]` 
 
-belongs_to
-author
+belongs_to author
 
 has_many
 hastags
@@ -47,17 +47,21 @@ comments
 
 ## notifications
 
-column name      | data type | details
------------------|-----------|---------------
-id               | integer   | not null, primary key
-source_user      | integer   | not null, foreign key (users)
-notify_user      | integer   | not null, foreign key (users)
-target_type      | string    | not null, type(like-post, like-comment, comment-post, follow-user)
-target_id        | integer   | not null, foreign key (polymorphic(post, comment, user))
-created_at       | datetime  | not null
-updated_at       | datetime  | not null
+column name       | data type | details
+------------------|-----------|---------------
+id                | integer   | not null, primary key
+source_user       | integer   | not null, foreign key (users)
+notified_user     | integer   | not null, foreign key (users)
+notification_type | string    | not null, type(post-like, comment-like, comment-post, followed-user)
+target_id         | integer   | not null, foreign key (polymorphic(post, comment, follow))
+created_at        | datetime  | not null
+updated_at        | datetime  | not null
 
-index on `[target_user, created_at]`  
+index on `[notified_user, created_at]`  
+
+belongs_to
+notified_user
+source_user
 
 ## follows
 
