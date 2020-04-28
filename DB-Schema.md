@@ -53,7 +53,7 @@ id                | integer   | not null, primary key
 source_user       | integer   | not null, foreign key (users)
 notified_user     | integer   | not null, foreign key (users)
 notification_type | string    | not null, type(post-like, comment-like, comment-post, followed-user)
-target_id         | integer   | not null, foreign key (polymorphic(post, comment, follow))
+subject_id        | integer   | not null, foreign key (polymorphic(post, comment, follow))
 created_at        | datetime  | not null
 updated_at        | datetime  | not null
 
