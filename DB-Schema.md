@@ -13,11 +13,15 @@ profile_url     | string    | null
 created_at	| datetime  | not null
 updated_at	| datetime  | not null
 
+### Index
 ````ruby
 index on `username` `unique: true`  
 index on `email` `unique: true`  
 index on `session_token` `unique: true` 
+````
 
+### Relations
+````ruby
   has_many :posts,
     class_name: 'Post',
     foreign_key: :author_id,
@@ -51,40 +55,56 @@ image_url    | string    | not null
 created_at   | datetime  | not null
 updated_at   | datetime  | not null
 
+### Index
 ````ruby
 index on `[author_id, created_at]`    
-
-belongs_to :author,   
-    class_name: 'User',   
-    foreign_key: :author_id ,
-    dependent: :destroy,   
-    optional: true,   
-    polymorphic: true      
 ````
 
-has_many
-hastags
-likes
-comments
+### Relations
+````ruby
+  has_many :hashtags,   
+    class_name: 'Hashtag',
+    foreign_key: :post_id,
+    dependent: :destroy
 
+  has_many :likes,  -> { where entity_type: 'post' },   
+    class_name: 'Like',
+    foreign_key: :entity_id,
+    dependent: :destroy
+
+  has_many :comments,   
+    class_name: 'Comment',
+    foreign_key: :post_id,
+    dependent: :destroy
+````
 
 ## notifications
 
 column name       | data type | details
 ------------------|-----------|---------------
 id                | integer   | not null, primary key
-source_user       | integer   | not null, foreign key (users)
-notified_user     | integer   | not null, foreign key (users)
+source_user_id    | integer   | not null, foreign key (users)
+notified_user_id  | integer   | not null, foreign key (users)
 notification_type | string    | not null, type(post-like, comment-like, comment-post, followed-user)
-entity_id        | integer   | not null, foreign key (polymorphic(post, comment, follow))
+entity_id         | integer   | not null, foreign key (polymorphic(post, comment, follow))
 created_at        | datetime  | not null
 updated_at        | datetime  | not null
 
+### Index
+````ruby
 index on `[notified_user, created_at]`  
+````
 
-belongs_to
-notified_user
-source_user
+### Relations
+````ruby
+  belongs_to :notified_user,   
+    class_name: 'User',   
+    foreign_key: :notified_user_id     
+
+  belongs_to :source_user,   
+    class_name: 'User',   
+    foreign_key: :source_user_id  
+````
 
 ## follows
 
@@ -92,18 +112,25 @@ column name      | data type | details
 -----------------|-----------|---------------
 id               | integer   | not null, primary key
 follower_id      | integer   | not null, foreign key (users)
-followed_entity  | string    | not null, type(user, hashtag)
+followed_type    | string    | not null, type(user, hashtag)
 followed_id      | integer   | not null, foreign key (polymorphic(user, hashtag))
 created_at       | datetime  | not null
 updated_at       | datetime  | not null
 
+## Index
+````ruby
 index on `user_id` `unique: true` 
 index on `followed_id` `unique: true` 
+````
 
-belongsto
-follower
-followed
- 
+### Relations
+````ruby
+  belongs_to :follower,   
+    class_name: 'User',   
+    foreign_key: :follower_id  
+
+  belongs_to :followed, polymorphic: true    
+````
 
 ## hashtags
 
@@ -155,3 +182,14 @@ belongs_to author, post, comment
 has_many likes, comments
 
 [Back](https://github.com/leesavage09/notinstagram/wiki)
+
+
+
+````ruby
+belongs_to :author,   
+    class_name: 'User',   
+    foreign_key: :author_id ,
+    dependent: :destroy,   
+    optional: true,   
+    polymorphic: true      
+````
