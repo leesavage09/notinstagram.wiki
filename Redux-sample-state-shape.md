@@ -11,9 +11,10 @@
   }
 ````
 
-## User errors
+### Signup errors
+````js
   errors: {
-    user: {
+    signup: {
       username: [
         'Username can only use letters, numbers, underscores and periods'
       ],
@@ -25,10 +26,11 @@
       ]
     }
   }
+````
 
-== Session
-
-  session: {
+## Authorisation
+````js
+  auth: {
     user: {
       id: 4,
       email: 'someone@gmail.com',
@@ -38,7 +40,10 @@
       profile_url: null
     }
   }
+````
 
+## yfytf
+````js
   posts: {
     34: {
       id: 34,
@@ -47,3 +52,4 @@
       image_url:  '###'      
     }
   }
+````
