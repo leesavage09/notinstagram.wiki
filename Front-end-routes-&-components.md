@@ -1,13 +1,13 @@
-The inital build is for mobile User-Agents. Non mobile useragets will have a diffrent UI
+This is the front-end routes and components for mobile User-Agents. Non-mobile User-Agents will have a different UI.
 
-Routes are described as    
+Routes are described as:      
 `/path`
 
-Components are described as 
+Components are described as:   
 * `component_name`   
 * * `nested_component_name`
 
-Components will only have their subcomponents described once. When referenced later the subcomponents should be assumed from the previous definition 
+Components will only have their subcomponents described once. When referenced later the subcomponents should be assumed from the previous definition.   
  
 ## Public routes
 
