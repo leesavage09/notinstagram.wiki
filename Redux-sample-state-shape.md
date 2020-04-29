@@ -53,15 +53,19 @@
 ````js
   entities: {
     profiles: {
-      id: 42,
-      username: 'someone',
-      name: 'Some Name',
-      bio: 'This is my bio',
-      profile_url: null,
-      posts: [34,57,95],
-      followers: [34,62,34],
-      followed_users: [23,37],
-      followed_tags: [6,2],
+      id: 42 {
+        username: 'someone',
+        name: 'Some Name',
+        bio: 'This is my bio',
+        profile_url: null,
+        posts: [34,57,95],
+        followers: [34,62,34],
+        followed_users: [23,37],
+        followed_tags: [6,2]
+      }
+      id: 43 {
+        ....
+      }
     }
   }
 ````
@@ -70,15 +74,19 @@
 ````js
   entities: {
     posts: {
-      id: 22,
-      author: 5,
-      body: 'this is the post body',
-      image_url: '###/some.jpg',
-      bio: 'This is my bio',
-      created: '1 Hour ago',
-      hashtags: [34,57,95], 
-      likes: [12,2], 
-      comments: [64,23,32], 
+      id: 22 {
+        author: 5,
+        body: 'this is the post body',
+        image_url: '###/some.jpg',
+        bio: 'This is my bio',
+        created: '1 Hour ago',
+        hashtags: [34,57,95], 
+        likes: [12,2], 
+        comments: [64,23,32]
+      }
+      id: 26 {
+        ....
+      }
     }
   }
 ````
@@ -87,10 +95,14 @@
 ````js
   entities: {
     notifications: {
-      id: 6,
-      source_user: 5,
-      subject_type: 'like',
-      subject_id: 66, 
+      id: 6 {
+        source_user: 5,
+        subject_type: 'like',
+        subject_id: 66
+      }
+      id: 9 {
+        ....
+      } 
     }
   }
 ````
@@ -100,9 +112,13 @@
 ````js
   entities: {
     hashtags: {
-      id: 6,
-      name: '#notinstagram',
-      posts: [3,6,86,34]
+      id: 6 {
+        name: '#notinstagram',
+        posts: [3,6,86,34]
+      }
+      id: 32 {
+        ....
+      }
     }
   }
 ````
@@ -111,10 +127,14 @@
 ````js
   entities: {
     likes: {
-      id: 6,
-      liker: 5,
-      liked_type: 'post',
-      liked_id: 12
+      id: 6 {
+        liker: 5,
+        liked_type: 'post',
+        liked_id: 12
+      }
+      id: 23 {
+        ....
+      }
     }
   }
 ````
@@ -124,11 +144,15 @@
 ````js
   entities: {
     comments: {
-      id: 53,
-      author: 3,
-      body: 'this is the comment',
-      post: 33
-      parent_comment: null
+      id: 53 {
+        author: 3,
+        body: 'this is the comment',
+        post: 33
+        parent_comment: null
+      }
+      id: 76 {
+        ....
+      }
     }
   }
 ````
