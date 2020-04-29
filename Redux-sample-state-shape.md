@@ -32,24 +32,33 @@
 ````js
   auth: {
     user: {
-      id: 4,
+      id: 20,
       email: 'someone@gmail.com',
       username: 'someone',
       name: 'Some Name',
       bio: 'This is my bio',
-      profile_url: null
+      profile_url: null,
+      notifications: [16,17,18,19],  
+      posts: [16,43,74],
+      followers: [36,74,83],
+      follows: [33,77,33], 
     }
   }
 ````
 
-## yfytf
+## Normalized entities
 ````js
-  posts: {
-    34: {
-      id: 34,
-      author_id: 4,
-      body: 'text'
-      image_url:  '###'      
+  entities: {
+    profiles: {
+      id: 42,
+      email: 'someone@gmail.com',
+      username: 'someone',
+      name: 'Some Name',
+      bio: 'This is my bio',
+      profile_url: null,
+      posts: [34,57,95],
+      followers: [34,62,34],
+      follows: [23,37],
     }
   }
 ````
