@@ -32,7 +32,7 @@ index on `session_token` `unique: true`
     foreign_key: :notified_user,
     dependent: :destroy
 
-  has_many :followers, -> { where followed_entity: 'user' },   
+  has_many :followers, -> { where followed_type: 'user' },   
     class_name: 'Follow',
     foreign_key: :followed_id, 
     dependent: :destroy
@@ -72,9 +72,9 @@ index on `created_at'
     through: :taggings,
     source: :hashtag
 
-  has_many :likes,  -> { where entity_type: 'post' },   
+  has_many :likes,  -> { where liked_type: 'post' },   
     class_name: 'Like',
-    foreign_key: :entity_id,
+    foreign_key: :liked_id,
     dependent: :destroy
 
   has_many :comments,   
