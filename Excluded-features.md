@@ -1,14 +1,14 @@
 The following features will be excluded from the initial build.
 
 * @user
-* Storys
+* Stories
 * Multi-image posts
 * Video posts
 * Geotagging
 * User tagging
-* Suggesting users to follow
+* New follow suggestions
 * Favorites
-* Send chat messages
-* Share posts to chat
+* Direct messaging
+* Sharing posts
 
 [Back](https://github.com/leesavage09/notinstagram/wiki)
