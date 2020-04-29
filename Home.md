@@ -10,7 +10,7 @@ Some of the main differences between Instagram native and the Instagram web-app 
 ## Features
 
 * [MVP feature list](https://github.com/leesavage09/notinstagram/wiki/MVP)     
-* [Excluded features](https://github.com/leesavage09/notinstagram/wiki/Additional-features,-for-future-development)   
+* [Excluded features](https://github.com/leesavage09/notinstagram/wiki/Excluded-features)   
 
 ## Wireframes
 A full set of wireframes are not required as Instagram will serve as the reference. 
