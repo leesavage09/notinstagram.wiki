@@ -78,7 +78,6 @@
         author: 5,
         body: 'this is the post body',
         image_url: '###/some.jpg',
-        bio: 'This is my bio',
         created: '1 Hour ago',
         hashtags: [34,57,95], 
         likes: [12,2], 
