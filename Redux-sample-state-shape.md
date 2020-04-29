@@ -108,6 +108,27 @@
 ````
 
 ### Likes
+````js
+  entities: {
+    likes: {
+      id: 6,
+      liker: 5,
+      liked_type: 'post',
+      liked_id: 12
+    }
+  }
+````
 
 
 ### Comments
+````js
+  entities: {
+    comments: {
+      id: 53,
+      author: 3,
+      body: 'this is the comment',
+      post: 33
+      parent_comment: null
+    }
+  }
+````
