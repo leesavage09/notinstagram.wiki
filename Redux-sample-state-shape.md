@@ -47,6 +47,8 @@
 ````
 
 ## Normalized entities
+
+### Profiles
 ````js
   entities: {
     profiles: {
@@ -59,6 +61,35 @@
       posts: [34,57,95],
       followers: [34,62,34],
       follows: [23,37],
+    }
+  }
+````
+
+### Posts
+````js
+  entities: {
+    posts: {
+      id: 22,
+      author: 5,
+      body: 'this is the post body',
+      image_url: '###/some.jpg',
+      bio: 'This is my bio',
+      created: '1 Hour ago',
+      hashtags: [34,57,95], 
+      likes: [12,2], 
+      comments: [64,23,32], 
+    }
+  }
+````
+
+### Notifications
+````js
+  entities: {
+    notifications: {
+      id: 6,
+      source_user: 5,
+      subject_type: 'like',
+      subject_id: 66, 
     }
   }
 ````
