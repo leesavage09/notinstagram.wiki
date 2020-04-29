@@ -63,10 +63,14 @@ index on `created_at'
 
 ### Relations
 ````ruby
-  has_many :hashtags,   
-    class_name: 'Hashtag',
+  has_many :taggings,   
+    class_name: 'Tagging',
     foreign_key: :post_id,
     dependent: :destroy
+
+  has_many :hashtags,
+    through: :taggings,
+    source: :hashtag
 
   has_many :likes,  -> { where entity_type: 'post' },   
     class_name: 'Like',
