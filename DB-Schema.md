@@ -145,27 +145,47 @@ column name      | data type | details
 -----------------|-----------|---------------
 id               | integer   | not null, primary key
 name             | string    | not null
-post_id          | integer   | not null, foreign key (posts)
 created_at       | datetime  | not null
 updated_at       | datetime  | not null
 
 ### Index
 ````ruby
-index on [`name`, `post_id`] `unique: true` 
+index on `name` `unique: true` 
 ````
 
-### Relations    ???????????????????THIS CANT WORK
+### Relations    
 ````ruby
-  has_many :followers, -> { where followed_entity: 'hashtag' },   
-    class_name: 'Follow',
-    foreign_key: :followed_id, 
-    dependent: :destroy
+   has_many :posts,
+    through: :taggings,
+    source: :post
+````
 
-  belongs_to :posts,   
+
+## taggings
+
+column name      | data type | details
+-----------------|-----------|---------------
+id               | integer   | not null, primary key
+hashtag_id       | integer   | not null foreign key (hashtags)
+post_id          | integer   | not null, foreign key (posts)
+created_at       | datetime  | not null
+updated_at       | datetime  | not null
+
+````ruby
+index on [`hashtag_id`, `post_id`] `unique: true` 
+index on `post_id`
+````
+
+### Relations 
+````ruby
+  belongs_to :hashtag,   
+    class_name: 'Hashtag',   
+    foreign_key: :hashtag_id 
+
+  belongs_to :post,   
     class_name: 'Post',   
     foreign_key: :post_id    
 ````
-????????????????? hasmany   ? can you see who is following a hastag
 
 ## likes
 
@@ -206,7 +226,8 @@ parent_comment_id | integer   | null, foreign key(comment)
 ### Index
 ````ruby
 index on `author_id`
-index on `target_post`
+index on `post_id`
+index on `parent_comment_id`
 ````
 
 ### Relations
@@ -219,15 +240,11 @@ index on `target_post`
     class_name: 'Post',   
     foreign_key: :post_id 
 
-  belongs_to :parent_comment,   
-    class_name: 'Comment',   
-    foreign_key: :parent_comment_id,   
-    optional: true 
+  belongs_to :parent,   
+    :class_name :Comment
 
-????????????????? hasmany   ? can you see who is following a hastag
-  has_many :comments, -> { where parent_comment_id: :id },   
-    class_name: 'Comment',
-    foreign_key: :??????
+  has_many :comments,   
+    :foreign_key :parent_comment_id
 
   has_many :likes,   
     class_name: 'Like',
