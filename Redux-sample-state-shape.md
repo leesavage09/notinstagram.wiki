@@ -41,7 +41,8 @@
       notifications: [16,17,18,19],  
       posts: [16,43,74],
       followers: [36,74,83],
-      follows: [33,77,33], 
+      followed_users: [33,77,33],
+      followed_tags: [2] 
     }
   }
 ````
@@ -53,14 +54,14 @@
   entities: {
     profiles: {
       id: 42,
-      email: 'someone@gmail.com',
       username: 'someone',
       name: 'Some Name',
       bio: 'This is my bio',
       profile_url: null,
       posts: [34,57,95],
       followers: [34,62,34],
-      follows: [23,37],
+      followed_users: [23,37],
+      followed_tags: [6,2],
     }
   }
 ````
@@ -93,3 +94,20 @@
     }
   }
 ````
+
+
+### Hashtags
+````js
+  entities: {
+    hashtags: {
+      id: 6,
+      name: '#notinstagram',
+      posts: [3,6,86,34]
+    }
+  }
+````
+
+### Likes
+
+
+### Comments
