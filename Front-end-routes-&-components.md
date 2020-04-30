@@ -79,7 +79,6 @@ Components will only have their subcomponents described once. When referenced la
 ### `/create/style` Image editor   
 * `mobile-header` 
 * `image_editor`
-* * `?`
 * `bottom-nav`
 
 ### `/create/details` Post editor   
