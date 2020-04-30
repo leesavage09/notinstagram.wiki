@@ -80,8 +80,33 @@
         body: 'this is the post body',
         created: '1 Hour ago',
         hashtags: [34,57,95], 
-        likes: [12,2], 
-        comments: [64,23,32]
+        likes: {
+          id: 6 {
+            liker: 5
+          }
+          id: 54 {
+            liker: 9
+          }
+        }
+        comments: {
+          id: 53 {
+            author: 3,
+            body: 'this is the comment',
+            comments: {
+              id: {
+                ...
+              }
+            }
+            likes: {
+              id: 8 {
+                liker: 14
+              }
+            }
+          }
+          id: 77 {
+            ...
+          }
+        }
       }
       id: 26 {
         ....
@@ -129,38 +154,7 @@
   }
 ````
 
-### Likes
-````js
-  entities: {
-    likes: {
-      id: 6 {
-        liker: 5,
-        liked_type: 'post',
-        liked_id: 12
-      }
-      id: 23 {
-        ....
-      }
-    }
-  }
-````
 
 
-### Comments
-````js
-  entities: {
-    comments: {
-      id: 53 {
-        author: 3,
-        body: 'this is the comment',
-        post: 33
-        parent_comment: null
-      }
-      id: 76 {
-        ....
-      }
-    }
-  }
-````
 
 [Back](https://github.com/leesavage09/notinstagram/wiki)
