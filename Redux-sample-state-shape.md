@@ -63,7 +63,19 @@ notifications: {
   }
   id: 8 {
     source_user: 5,
-    activity_type: 'follow',
+    activity_type: 'commented',
+    target_type: 'post'
+    target_id: 33
+  }
+  id: 8 {
+    source_user: 5,
+    activity_type: 'responded',
+    target_type: 'comment'
+    target_id: 23
+  }
+  id: 9 {
+    source_user: 5,
+    activity_type: 'followed',
     target_type: 'user'
     target_id: 20
   }
