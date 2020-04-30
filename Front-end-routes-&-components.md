@@ -42,14 +42,16 @@ Components will only have their subcomponents described once. When referenced la
 ### `/post/comments` The comments on a post
 * `mobile-header` 
 * `comment-input`
+* * `icon`
+* * `searchbox`
 * `comment`
-* * `followable-icon`
+* * `icon`
 * * `comment-body`
 * `bottom-nav`
 
 ### `/profile/:id` A users profile page   
 * `mobile-header` 
-* `followable-icon`
+* `icon`
 * `profile_details`
 * * `profile_summary`
 * * `post_grid`
@@ -60,7 +62,7 @@ Components will only have their subcomponents described once. When referenced la
 * `mobile-header` 
 * `followable_items`
 * * `followable_item`
-* * * `followable-icon`
+* * * `icon`
 * `bottom-nav`
 
 ### `/profile/:id/following` A users following   
@@ -83,7 +85,7 @@ Components will only have their subcomponents described once. When referenced la
 ### `/create/details` Post editor   
 * `mobile-header` 
 * `post_caption_editor`
-* * `followable-icon`
+* * `icon`
 * `bottom-nav`
 
 
@@ -91,12 +93,12 @@ Components will only have their subcomponents described once. When referenced la
 * `mobile-header` 
 * `activity_items`
 * * `activity_item`
-* * * `followable-icon`
+* * * `icon`
 * `bottom-nav`
 
 ### `/account` The loged in users account page   
 * `mobile-header` 
-* `followable-icon`
+* `icon`
 * `profile_details`
 * `bottom-nav`
  
