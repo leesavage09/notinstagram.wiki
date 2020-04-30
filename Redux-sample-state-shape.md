@@ -51,13 +51,13 @@ session: {
 notifications: {
   id: 6 {
     source_user: 5,
-    activity_type: 'like',
+    activity_type: 'liked',
     target_type: 'post'
     target_id: 66
   }
   id: 7 {
     source_user: 5,
-    activity_type: 'like',
+    activity_type: 'liked',
     target_type: 'comment'
     target_id: 74
   }
