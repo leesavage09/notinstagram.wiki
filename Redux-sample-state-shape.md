@@ -53,31 +53,36 @@ notifications: {
     source_user: 5,
     activity_type: 'liked',
     target_type: 'post'
-    target_id: 66
+    target_id: 66,
+    time_ago: 'Just a moment ago'
   }
   id: 7 {
     source_user: 5,
     activity_type: 'liked',
     target_type: 'comment'
-    target_id: 74
+    target_id: 74,
+    time_ago: '30m'
   }
   id: 8 {
     source_user: 5,
     activity_type: 'commented',
     target_type: 'post'
-    target_id: 33
-  }
-  id: 8 {
-    source_user: 5,
-    activity_type: 'responded',
-    target_type: 'comment'
-    target_id: 23
+    target_id: 33,
+    time_ago: '1h'
   }
   id: 9 {
     source_user: 5,
+    activity_type: 'responded',
+    target_type: 'comment'
+    target_id: 23,
+    time_ago: '1d'
+  }
+  id: 10 {
+    source_user: 5,
     activity_type: 'followed',
     target_type: 'user'
-    target_id: 20
+    target_id: 20,
+    time_ago: '1w'
   }
 }
 ````
