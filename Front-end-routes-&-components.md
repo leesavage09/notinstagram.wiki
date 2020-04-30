@@ -24,11 +24,11 @@ Components will only have their subcomponents described once. When referenced la
 * `post_feed` 
 * * `post`
 * * * `post-header`   
-* * * * `followable-icon` 
+* * * * `icon` 
 * * * `post-image`   
 * * * `post-buttons`   
 * * * * `post button`   
-* * * `likes-lable`   
+* * * `likes-label`   
 * * * `post-body`
 * * * `post-comments`
 * * * * `comment`
