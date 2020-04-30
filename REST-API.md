@@ -33,8 +33,8 @@
 * Unlike a comment `DELETE /api/comments/:id/like`
 
 ### Comment
-* Comment on a post `POST /api/post/:id/comment`
-* Delete a comment `DELETE /api/post/:id/comment`
+* Comment on a post `POST /api/comment`
+* Delete a comment `DELETE /api/comment`
 
 ### Notifications
 * Get users notification `GET /api/notifications`
