@@ -32,12 +32,12 @@ index on `session_token` `unique: true`
     foreign_key: :notified_user,
     dependent: :destroy
 
-  has_many :followers, -> { where followed_type: 'user' },   
+  has_many :inward_followers, -> { where followed_type: 'user' },   
     class_name: 'Follow',
     foreign_key: :followed_id, 
     dependent: :destroy
 
-  has_many :follows,   
+  has_many :outward_follows,   
     class_name: 'Follow',
     foreign_key: :follower_id,
     dependent: :destroy
@@ -94,8 +94,8 @@ column name       | data type | details
 id                | integer   | not null, primary key
 source_user_id    | integer   | not null, foreign key (users)
 notified_user_id  | integer   | not null, foreign key (users)
-subject_type      | string    | not null, 
-subject_id        | integer   | not null, polymorphic(like, comment, follow)
+activity_type     | string    | not null, 
+activity_id       | integer   | not null, polymorphic(like, comment, follow)
 created_at        | datetime  | not null
 updated_at        | datetime  | not null
 
@@ -114,7 +114,7 @@ index on `[notified_user, created_at]`
     class_name: 'User',   
     foreign_key: :source_user_id  
 
-  belongs_to :subject, polymorphic: true   
+  belongs_to :activity, polymorphic: true   
 ````
 
 ## follows
@@ -148,13 +148,13 @@ index on `followed_id` `unique: true`
 column name      | data type | details
 -----------------|-----------|---------------
 id               | integer   | not null, primary key
-name             | string    | not null
+tag_name         | string    | not null
 created_at       | datetime  | not null
 updated_at       | datetime  | not null
 
 ### Index
 ````ruby
-index on `name` `unique: true` 
+index on `tag_name` `unique: true` 
 ````
 
 ### Relations    
@@ -245,10 +245,11 @@ index on `parent_comment_id`
     foreign_key: :post_id 
 
   belongs_to :parent,   
-    :class_name :Comment
+    class_name: :Comment,
+    optional: true
 
   has_many :comments,   
-    :foreign_key :parent_comment_id
+    foreign_key: :parent_comment_id
 
   has_many :likes,   
     class_name: 'Like',
