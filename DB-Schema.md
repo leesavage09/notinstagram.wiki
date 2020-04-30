@@ -9,7 +9,7 @@ bio             | text      | null, length(150)
 email           | string    | not null, length(254)
 session_token   | string    | not null
 password_digest | string    | not null
-profile_url     | string    | null
+image_url       | string    | null
 created_at	| datetime  | not null
 updated_at	| datetime  | not null
 
