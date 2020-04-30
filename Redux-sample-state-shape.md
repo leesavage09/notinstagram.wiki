@@ -57,7 +57,7 @@
         username: 'someone',
         name: 'Some Name',
         bio: 'This is my bio',
-        profile_url: null,
+        image_url: null,
         posts: [34,57,95],
         followers: [34,62,34],
         followed_users: [23,37],
@@ -76,8 +76,8 @@
     posts: {
       id: 22 {
         author: 5,
-        body: 'this is the post body',
         image_url: '###/some.jpg',
+        body: 'this is the post body',
         created: '1 Hour ago',
         hashtags: [34,57,95], 
         likes: [12,2], 
@@ -99,9 +99,16 @@
         subject_type: 'like',
         subject_id: 66
       }
-      id: 9 {
-        ....
-      } 
+      id: 7 {
+        source_user: 2,
+        subject_type: 'follow',
+        subject_id: 10
+      }
+      id: 8 {
+        source_user: 5,
+        subject_type: 'comment',
+        subject_id: 66
+      }
     }
   }
 ````
@@ -155,3 +162,5 @@
     }
   }
 ````
+
+[Back](https://github.com/leesavage09/notinstagram/wiki)
